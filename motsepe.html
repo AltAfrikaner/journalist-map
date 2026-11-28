@@ -127,6 +127,21 @@ body.aa-premium--motsepe main{width:100%;overflow:hidden}
 /* Cream callouts are light surfaces: their headings must use dark ink, never the gold used on navy cards. */
 .m-section .m-callout h3{color:#84252a!important}
 .m-section .m-callout .m-label{color:#84252a!important}
+/* Hard contrast overrides for dark evidence cards: keep all copy readable above the navy surface. */
+body.aa-premium--motsepe .m-card{background:#12243a!important;color:#f4f6f8!important}
+body.aa-premium--motsepe .m-card h3,
+body.aa-premium--motsepe .m-card h3[style]{color:#f2ce83!important}
+body.aa-premium--motsepe .m-card p,
+body.aa-premium--motsepe .m-card .m-fact-value{color:#edf2f7!important}
+body.aa-premium--motsepe .m-card p strong{color:#fff!important}
+body.aa-premium--motsepe .m-card a{color:#f0c978!important;text-decoration-color:#f0c978!important}
+body.aa-premium--motsepe .m-card a:hover{color:#fff!important}
+body.aa-premium--motsepe .m-card .m-card-tag{color:#f0c978!important}
+.m-editorial-visual{margin:clamp(30px,4vw,54px) auto;overflow:hidden;border:1px solid #465a72;background:#0b192a}
+.m-editorial-visual img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover}
+.m-editorial-visual figcaption{padding:11px 16px;color:#dce4ed;background:#10223a;font-size:13px;line-height:1.5}
+@media(max-width:620px){.m-editorial-visual{margin:28px auto}.m-editorial-visual img{aspect-ratio:4/3}}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script defer src="assets/site-branding.js"></script>
@@ -146,7 +161,7 @@ body.aa-premium--motsepe main{width:100%;overflow:hidden}
 
 <figure class="aa-feature-art aa-feature-art--cinematic" aria-label="AI-generated editorial illustration">
 <img src="assets/covers-2026/motsepe.jpg" alt="AI-generated editorial illustration representing Patrice Motsepe's corporate and institutional networks" width="1600" height="640" loading="eager" decoding="async">
-<figcaption><strong>AI-generated editorial illustration.</strong> Corporate ownership and institutional roles. This artwork is illustrative, not documentary evidence.</figcaption>
+
 </figure>
 <div class="m-wrap m-feature-spacer"></div>
 <section class="m-stats" aria-label="Key dates and figures">
